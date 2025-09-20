@@ -1,0 +1,21 @@
+{
+  "name": "USDT",
+  "symbol": "USDT",
+  "description": "Tether USD - A stablecoin pegged to the US Dollar",
+  "image": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB/logo.svg",
+  "external_url": "https://tether.to",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Stablecoin"
+    },
+    {
+      "trait_type": "Peg",
+      "value": "USD"
+    },
+    {
+      "trait_type": "Decimals",
+      "value": "6"
+    }
+  ]
+}
